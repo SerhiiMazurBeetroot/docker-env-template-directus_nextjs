@@ -1,8 +1,29 @@
+# dependencies
 node_modules
+
+# Next.js
 .next
+out
+.vercel
+next-env.d.ts
+
+# Local secrets. docker/.env.example stays in the template.
 .env
-backend/uploads/*
+.env.local
+.env.*.local
+
+# Directus writes files in nested folders. Keep the empty dirs.
+backend/uploads/**
 !backend/uploads/.gitkeep
-backend/extensions/*
+backend/extensions/**
 !backend/extensions/.gitkeep
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS
 .DS_Store
+Thumbs.db

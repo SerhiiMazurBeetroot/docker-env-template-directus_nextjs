@@ -2,3 +2,5 @@
 **/.next
 **/.git
 **/npm-debug.log
+backend/uploads
+backend/extensions

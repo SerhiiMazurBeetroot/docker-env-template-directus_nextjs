@@ -1,6 +1,6 @@
-# docker-env Template for Directus
+# docker-env Template for Directus + Next.js
 
-This repository serves as a docker-env template for deploying a Directus application. It includes a Dockerfile and necessary configuration files to set up a containerized Directus environment.
+This repository serves as a docker-env template for a Next.js site with Directus and PostgreSQL. It includes the Compose file, Dockerfiles, and the Next.js app used when creating a `directus_nextjs` project.
 
 ## Usage
 
