@@ -1,0 +1,14 @@
+# default version if empty
+ARG NODE_VERSION=18
+
+FROM node:${NODE_VERSION}-alpine
+
+WORKDIR /app
+
+COPY frontend/package.json frontend/package-lock.json ./
+
+RUN npm ci
+
+COPY frontend/ ./
+
+CMD ["npm", "run", "dev"]
